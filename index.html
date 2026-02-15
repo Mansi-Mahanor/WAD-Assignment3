@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+
+ 
+    <link rel="stylesheet" href="style.css">
+
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+  
+    <div class="sidebar">
+        <h2>Admin</h2>
+        <ul>
+            <li><i class="bi bi-speedometer2"></i> Dashboard</li>
+            <li><i class="bi bi-people"></i> Users</li>
+            <li><i class="bi bi-bar-chart"></i> Reports</li>
+            <li><i class="bi bi-gear"></i> Settings</li>
+            <li><i class="bi bi-box-arrow-right"></i> Logout</li>
+        </ul>
+    </div>
+
+
+    <div class="main">
+        <div class="navbar">
+            <h3>Dashboard</h3>
+            <div class="nav-right">
+                <span>Welcome, Admin</span>
+                <i class="bi bi-person-circle"></i>
+            </div>
+        </div>
+
+     
+        <div class="cards">
+            <div class="card">
+                <h3>Total Users</h3>
+                <p>1,250</p>
+            </div>
+
+            <div class="card">
+                <h3>Revenue</h3>
+                <p>₹8,430</p>
+            </div>
+
+            <div class="card">
+                <h3>Orders</h3>
+                <p>320</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending Tasks</h3>
+                <p>12</p>
+            </div>
+        </div>
+    <div class="activity">
+        <h3>Recent Activity</h3>
+
+       <table>
+           <thead>
+              <tr>
+                <th>User</th>
+                <th>Activity</th>
+                <th>Date</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Mansi</td>
+                <td>Logged In</td>
+                <td>Today</td>
+                <td class="success">Success</td>
+              </tr>
+
+              <tr>
+                <td>Gauri</td>
+                <td>Placed Order</td>
+                <td>Today</td>
+                <td class="pending">Pending</td>
+              </tr>
+
+              <tr>
+                <td>Shruti</td>
+                <td>Payment Done</td>
+                <td>Yesterday</td>
+                <td class="success">Success</td>
+              </tr>
+
+              <tr>
+                <td>Aditee</td>
+                <td>Account Blocked</td>
+                <td>2 Days Ago</td>
+                <td class="danger">Failed</td>
+              </tr>
+            </tbody>
+         </table>
+    </div>
+ </div>
+</body>
+</html>
